@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>CrowdSafe AI — Smart Crowd Management & Safety Analysis System</title>
+    <meta name="description" content="Download CrowdSafe AI, the advanced multi-agent crowd simulation and blueprint editor. Design layouts, analyze risk, simulate emergency scenarios, and generate safety certificates.">
+    <meta name="keywords" content="crowd simulation, crowd safety, safety analysis, blueprint editor, digital twin, crowd management, agent-based modeling">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Remix Icon) -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Top Glow Effect -->
+    <div class="background-glow"></div>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="logo-group">
+                <img src="assets/logo.png" alt="CrowdSafe AI Logo" class="nav-logo" id="navLogo">
+                <span class="logo-text">CrowdSafe <span class="accent-text">AI</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#interactive-showcase" class="nav-link">Interactive Tour</a>
+                <a href="#requirements" class="nav-link">Specs</a>
+                <a href="#download" class="nav-link btn-download-nav">
+                    <i class="ri-download-line"></i> Download
+                </a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-github" id="githubLink" title="View Source on GitHub">
+                    <i class="ri-github-fill"></i> <span class="git-text">GitHub</span>
+                </a>
+                <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation Menu">
+                    <i class="ri-menu-3-line"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay">
+        <div class="mobile-overlay-content">
+            <a href="#features" class="mobile-link">Features</a>
+            <a href="#interactive-showcase" class="mobile-link">Interactive Tour</a>
+            <a href="#requirements" class="mobile-link">Specs</a>
+            <a href="#download" class="mobile-link btn-download-mobile">
+                <i class="ri-download-line"></i> Download for Windows
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="version-badge animate-fade-in">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">v1.0.0 Windows Release</span>
+                </div>
+                
+                <h1 class="hero-title animate-fade-in" style="animation-delay: 0.1s;">
+                    Next-Gen Crowd Safety & <span class="gradient-text">Simulation AI</span>
+                </h1>
+                
+                <p class="hero-subtitle animate-fade-in" style="animation-delay: 0.2s;">
+                    Design venue layouts, simulate thousands of real-time agents, evaluate risk hotspots, and generate official safety certificates with our high-fidelity crowd management suite.
+                </p>
+                
+                <div class="hero-actions animate-fade-in" style="animation-delay: 0.3s;">
+                    <a href="#download" class="btn btn-primary" id="heroDownloadBtn">
+                        <i class="ri-windows-fill"></i>
+                        <span class="btn-inner">
+                            <span class="btn-title">Download for Windows</span>
+                            <span class="btn-subtext">v1.0.0 (ZIP Package, ~81MB)</span>
+                        </span>
+                    </a>
+                    
+                    <a href="#features" class="btn btn-secondary" id="heroLearnMoreBtn">
+                        Explore Features <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+
+                <div class="hero-trust animate-fade-in" style="animation-delay: 0.4s;">
+                    <div class="trust-item"><i class="ri-shield-check-line text-emerald"></i> Bundled Java Runtime</div>
+                    <div class="trust-item"><i class="ri-flashlight-line text-cyan"></i> No installation required</div>
+                    <div class="trust-item"><i class="ri-cpu-line text-purple"></i> Local & Private Execution</div>
+                </div>
+            </div>
+            
+            <div class="hero-visual animate-scale-up" style="animation-delay: 0.2s;">
+                <div class="mockup-window">
+                    <div class="mockup-header">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-title">CrowdSafe AI — Real-time Simulation Engine</span>
+                    </div>
+                    <div class="mockup-body">
+                        <img src="assets/hero-mockup.png" alt="CrowdSafe AI Interface Mockup" class="mockup-image" id="mockupImage">
+                        <div class="mockup-overlay-play">
+                            <i class="ri-play-circle-line"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Built for Precision, Engineered for Safety</h2>
+                <p class="section-subtitle">Discover the powerful toolkit designed to map, simulate, and optimize venue operations for emergencies and peak capacities.</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper purple-glow">
+                        <i class="ri-layout-masonry-line"></i>
+                    </div>
+                    <h3 class="feature-title">Blueprint Editor</h3>
+                    <p class="feature-description">
+                        Draw structures, place exit gates, walls, and roads with a few clicks. Position critical assets like stages, booths, and temples.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ri-checkbox-circle-fill"></i> Grid alignment snap tool</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Interactive capacity calculator</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> AI-powered layout analysis</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper blue-glow">
+                        <i class="ri-bubble-chart-line"></i>
+                    </div>
+                    <h3 class="feature-title">Agent Simulation</h3>
+                    <p class="feature-description">
+                        Simulate thousands of individual virtual agents moving through your environment. Modify behavioral rules, speed, and target goals.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ri-checkbox-circle-fill"></i> Intelligent pathfinding</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Live agent counter & charts</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Flow-rate measurement meters</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper emerald-glow">
+                        <i class="ri-fire-line"></i>
+                    </div>
+                    <h3 class="feature-title">Emergency Scenarios</h3>
+                    <p class="feature-description">
+                        Test evacuation preparedness under panic. Trigger emergency scenarios such as fire, blockages, or stampede conditions instantly.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ri-checkbox-circle-fill"></i> Visual panic response modeling</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Bottleneck identification</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Evacuation duration timer</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper amber-glow">
+                        <i class="ri-bubble-chart-fill"></i>
+                    </div>
+                    <h3 class="feature-title">Density Heatmaps</h3>
+                    <p class="feature-description">
+                        Toggle live 2D heatmaps to see high-risk congestion spots. Watch colors change dynamically as agents crowd or disperse.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ri-checkbox-circle-fill"></i> High-resolution overlay</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Adjustable opacity sliders</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Real-time color gradient coding</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper cyan-glow">
+                        <i class="ri-compass-3-line"></i>
+                    </div>
+                    <h3 class="feature-title">Digital Twin Templates</h3>
+                    <p class="feature-description">
+                        Kickstart your modeling using digital twin layouts modeled on real-world structures like Temples, Sports Stadiums, and Rally grounds.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ri-checkbox-circle-fill"></i> Pre-configured entry/exit rates</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Scale-accurate models</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Customizable parameters</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper pink-glow">
+                        <i class="ri-file-shield-2-line"></i>
+                    </div>
+                    <h3 class="feature-title">Safety Certificates</h3>
+                    <p class="feature-description">
+                        Extract complete analytics reports. Generate official, shareable compliance safety certificates after satisfying security thresholds.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="ri-checkbox-circle-fill"></i> Auto-generated compliance PDF</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Risk matrix categorization</li>
+                        <li><i class="ri-checkbox-circle-fill"></i> Performance indicators</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Tour Showcase -->
+    <section id="interactive-showcase" class="showcase-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Explore the Core Workspaces</h2>
+                <p class="section-subtitle">Switch between views to understand how CrowdSafe AI enables complete safety planning.</p>
+            </div>
+            
+            <div class="showcase-tabs">
+                <button class="tab-btn active" data-tab="editor" id="tabEditor">
+                    <i class="ri-layout-masonry-line"></i> Blueprint Editor
+                </button>
+                <button class="tab-btn" data-tab="simulator" id="tabSimulator">
+                    <i class="ri-bubble-chart-line"></i> Simulator Workspace
+                </button>
+                <button class="tab-btn" data-tab="dashboard" id="tabDashboard">
+                    <i class="ri-dashboard-3-line"></i> Analytics Dashboard
+                </button>
+            </div>
+            
+            <div class="showcase-content-wrapper">
+                <!-- Editor Tab -->
+                <div class="showcase-content active" id="showcase-editor">
+                    <div class="showcase-text">
+                        <span class="showcase-num">01</span>
+                        <h3 class="showcase-title">Design with Precision</h3>
+                        <p class="showcase-desc">
+                            The Interactive Blueprint Editor allows planners to construct walls, define open roads, place entry points, and assign exit gates. It handles multiple crowd sizes and gives real-world scale calculation warnings.
+                        </p>
+                        <div class="showcase-features">
+                            <div class="s-feat-item"><i class="ri-checkbox-circle-fill text-purple"></i> Drag-and-drop objects like stages and rally stages</div>
+                            <div class="s-feat-item"><i class="ri-checkbox-circle-fill text-purple"></i> Auto-snapping grid for clean blueprint designs</div>
+                            <div class="s-feat-item"><i class="ri-checkbox-circle-fill text-purple"></i> Live feedback on maximum safe capacity limits</div>
+                        </div>
+                    </div>
+                    <div class="showcase-visual-wrapper">
+                        <div class="showcase-tag purple">Editor View</div>
+                        <img src="assets/hero-mockup.png" alt="Blueprint Editor Workspace" class="showcase-img">
+                    </div>
+                </div>
+
+                <!-- Simulator Tab -->
+                <div class="showcase-content" id="showcase-simulator">
+                    <div class="showcase-text">
+                        <span class="showcase-num">02</span>
+                        <h3 class="showcase-title">Simulate Real-time Dynamics</h3>
+                        <p class="showcase-desc">
+                            Run high-fidelity simulations. Watch virtual agents move using specialized collision avoidance and target-seeking algorithms. Adjust entry rates, trigger blockades, and analyze immediate evacuation times.
+                        </p>
+                        <div class="showcase-features">
+                            <div class="s-feat-item"><i class="ri-checkbox-circle-fill text-cyan"></i> Inject crowds dynamically (+100, +500, +1000)</div>
+                            <div class="s-feat-item"><i class="ri-checkbox-circle-fill text-cyan"></i> Evacuation scenario simulation under panic conditions</div>
+                            <div class="s-feat-item"><i class="ri-checkbox-circle-fill text-cyan"></i> Instant heatmap overlay to locate high-density bottlenecks</div>
+                        </div>
+                    </div>
+                    <div class="showcase-visual-wrapper">
+                        <div class="showcase-tag cyan">Simulation View</div>
+                        <img src="assets/hero-mockup.png" alt="Simulation Workspace" class="showcase-img style-hue-simulate">
+                    </div>
+                </div>
+
+                <!-- Dashboard Tab -->
+                <div class="showcase-content" id="showcase-dashboard">
+                    <div class="showcase-text">
+                        <span class="showcase-num">03</span>
+                        <h3 class="showcase-title">Analyze & Certify</h3>
+                        <p class="showcase-desc">
+                            Retrieve complex statistics, area-wise crowd distributions, flow rates, and safety parameters. Test templates based on actual venues (e.g. rally stadiums), print standard compliance scores, and download PDF safety certificates.
+                        </p>
+                        <div class="showcase-features">
+                            <div class="s-feat-item"><i class="ri-checkbox-circle-fill text-emerald"></i> Interactive chart visualizers for live data logging</div>
+                            <div class="s-feat-item"><i class="ri-checkbox-circle-fill text-emerald"></i> Predictive algorithms for future congestion points</div>
+                            <div class="s-feat-item"><i class="ri-checkbox-circle-fill text-emerald"></i> Exportable compliance report with printable certificates</div>
+                        </div>
+                    </div>
+                    <div class="showcase-visual-wrapper">
+                        <div class="showcase-tag emerald">Dashboard View</div>
+                        <img src="assets/hero-mockup.png" alt="Analytics Dashboard Workspace" class="showcase-img style-hue-dashboard">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Requirements Section -->
+    <section id="requirements" class="requirements-section">
+        <div class="container">
+            <div class="requirements-wrapper">
+                <div class="req-info">
+                    <h2 class="section-title">System Requirements</h2>
+                    <p class="req-description">
+                        CrowdSafe AI runs entirely locally on your machine. All paths, blueprint layouts, and simulation analytics are stored locally on your device to ensure maximum privacy and security.
+                    </p>
+                    <div class="requirements-grid">
+                        <div class="req-card">
+                            <div class="req-icon"><i class="ri-computer-line"></i></div>
+                            <div class="req-detail">
+                                <h4>Operating System</h4>
+                                <p>Windows 10 / 11 (64-bit)</p>
+                            </div>
+                        </div>
+                        <div class="req-card">
+                            <div class="req-icon"><i class="ri-cpu-line"></i></div>
+                            <div class="req-detail">
+                                <h4>Processor</h4>
+                                <p>Intel Core i5 / AMD Ryzen 5 or equivalent</p>
+                            </div>
+                        </div>
+                        <div class="req-card">
+                            <div class="req-icon"><i class="ri-database-2-line"></i></div>
+                            <div class="req-detail">
+                                <h4>Memory & Disk</h4>
+                                <p>8 GB RAM (16 GB Recommended) • 250 MB Free Space</p>
+                            </div>
+                        </div>
+                        <div class="req-card">
+                            <div class="req-icon"><i class="ri-code-box-line"></i></div>
+                            <div class="req-detail">
+                                <h4>Java Runtime</h4>
+                                <p>Java 21+ (Bundled inside ZIP runtime, no installation required)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download-section">
+        <div class="container">
+            <div class="download-box glassmorphism">
+                <div class="download-glow-bg"></div>
+                <div class="download-content">
+                    <span class="download-tag">Direct Download</span>
+                    <h2 class="download-title">Get CrowdSafe AI</h2>
+                    <p class="download-text">
+                        Download the portable Windows package. Start drawing layouts and simulating crowds instantly with no complex setups or cloud subscriptions.
+                    </p>
+                    
+                    <div class="download-actions-grid">
+                        <a href="deploy/CrowdSafe-AI-v1.0.0-Windows.zip" class="download-btn-main" id="zipDownloadBtn">
+                            <i class="ri-file-zip-line"></i>
+                            <div class="dl-btn-text">
+                                <span class="dl-primary-text">Download Windows ZIP</span>
+                                <span class="dl-secondary-text">CrowdSafe-AI-v1.0.0-Windows.zip (81.6 MB)</span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <!-- Quick Setup Instructions -->
+                    <div class="setup-guide">
+                        <h3><i class="ri-settings-4-line"></i> Quick Start Instructions</h3>
+                        <div class="steps-grid">
+                            <div class="step-card">
+                                <div class="step-number">1</div>
+                                <h4>Download</h4>
+                                <p>Download the ZIP archive to your local drive.</p>
+                            </div>
+                            <div class="step-card">
+                                <div class="step-number">2</div>
+                                <h4>Extract</h4>
+                                <p>Right-click the ZIP and extract contents to a folder.</p>
+                            </div>
+                            <div class="step-card">
+                                <div class="step-number">3</div>
+                                <h4>Run App</h4>
+                                <p>Open the folder and run <strong>CrowdSafe AI.exe</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <div class="logo-group">
+                    <span class="logo-text">CrowdSafe <span class="accent-text">AI</span></span>
+                </div>
+                <p class="footer-desc">Professional agent-based crowd evacuation simulation and blueprint evaluation suite.</p>
+            </div>
+            <div class="footer-right">
+                <p class="copyright">&copy; 2026 CrowdSafe AI. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer"><i class="ri-github-fill"></i> Repository</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Script -->
+    <script src="app.js"></script>
+</body>
+</html>
